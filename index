@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Port Orford Ductless Mini Split Services | Expert HVAC Installation & Repair | (888) 918-9104</title>
+    <meta name="description" content="Premier ductless mini split services in Port Orford, OR 97465. 24/7 emergency HVAC repair, installation, maintenance. Free estimates. Call (888) 918-9104 today!">
+    <meta name="keywords" content="ductless mini splits Port Orford, HVAC Port Orford OR, air conditioning repair 97465, heat pump installation Port Orford">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PZJGBZXWSD"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PZJGBZXWSD');
+    </script>
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Port Orford Ductless Mini Split Experts",
+        "image": "https://example.com/logo.jpg",
+        "@id": "https://portorfordductless.com",
+        "url": "https://portorfordductless.com",
+        "telephone": "(888) 918-9104",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Port Orford",
+            "addressLocality": "Port Orford",
+            "addressRegion": "OR",
+            "postalCode": "97465",
+            "addressCountry": "US"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 42.7398,
+            "longitude": -124.4995
+        },
+        "openingHours": "Mo,Tu,We,Th,Fr,Sa,Su 00:00-23:59",
+        "sameAs": [
+            "https://www.facebook.com/portorfordductless",
+            "https://www.yelp.com/biz/port-orford-ductless"
+        ],
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "247"
+        },
+        "review": [
+            {
+                "@type": "Review",
+                "author": {
+                    "@type": "Person",
+                    "name": "Sarah Johnson"
+                },
+                "datePublished": "2024-08-15",
+                "reviewBody": "Excellent service! They installed our ductless mini split system quickly and professionally. Very knowledgeable technicians.",
+                "reviewRating": {
+                    "@type": "Rating",
+                    "ratingValue": "5"
+                }
+            }
+        ],
+        "serviceArea": {
+            "@type": "GeoCircle",
+            "geoMidpoint": {
+                "@type": "GeoCoordinates",
+                "latitude": 42.7398,
+                "longitude": -124.4995
+            },
+            "geoRadius": 50000
+        },
+        "priceRange": "$$"
+    }
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(26, 0, 51, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 15px 0;
+            transition: all 0.3s ease;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #FFD700;
+            font-size: 24px;
+            font-weight: 800;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #FFD700;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(135deg, #1a0033 0%, #2d0052 100%);
+            display: flex;
+            align-items: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><defs><pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M 50 0 L 0 0 0 50" fill="none" stroke="%23FFD700" stroke-width="0.5" opacity="0.1"/></pattern></defs><rect width="100%" height="100%" fill="url(%23grid)"/></svg>');
+            opacity: 0.1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 600px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #FFD700, #ffffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            color: #e0e0e0;
+        }
+
+        .cta-button {
+            background: linear-gradient(45deg, #8B0000, #DC143C);
+            color: white;
+            padding: 18px 35px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(139, 0, 0, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(139, 0, 0, 0.4);
+        }
+
+        /* Floating Phone */
+        .floating-phone {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(45deg, #8B0000, #DC143C);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            z-index: 1000;
+            box-shadow: 0 10px 30px rgba(139, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+        }
+
+        .floating-phone:hover {
+            transform: scale(1.1);
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 10px 30px rgba(139, 0, 0, 0.3); }
+            50% { box-shadow: 0 10px 40px rgba(139, 0, 0, 0.6); }
+            100% { box-shadow: 0 10px 30px rgba(139, 0, 0, 0.3); }
+        }
+
+        /* Sections */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1a0033;
+            margin-bottom: 50px;
+        }
+
+        .about {
+            background: #f8f9fa;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border-left: 4px solid #FFD700;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-card h3 {
+            color: #1a0033;
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .why-choose {
+            background: #1a0033;
+            color: white;
+        }
+
+        .why-choose .section-title {
+            color: white;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-item {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: #FFD700;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: #1a0033;
+        }
+
+        .reviews {
+            background: #f8f9fa;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .review-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .stars {
+            color: #FFD700;
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+        }
+
+        .reviewer {
+            font-weight: 600;
+            color: #1a0033;
+            margin-top: 15px;
+        }
+
+        .contact {
+            background: #1a0033;
+            color: white;
+            text-align: center;
+        }
+
+        .contact .section-title {
+            color: white;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            text-align: center;
+        }
+
+        .contact-item h3 {
+            color: #FFD700;
+            margin-bottom: 10px;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: 30px;
+            }
+            
+            .floating-phone {
+                bottom: 20px;
+                right: 20px;
+                padding: 12px 20px;
+            }
+        }
+
+        .service-area {
+            background: linear-gradient(135deg, #FFD700, #FFA500);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .service-area h2 {
+            color: #1a0033;
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .zip-codes {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .zip-code {
+            background: rgba(26, 0, 51, 0.1);
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: 600;
+            color: #1a0033;
+        }
+
+        .emergency-banner {
+            background: linear-gradient(45deg, #8B0000, #DC143C);
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .content-section {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .content-section h3 {
+            color: #1a0033;
+            font-size: 1.8rem;
+            margin: 30px 0 15px;
+            font-weight: 600;
+        }
+
+        .content-section p {
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: #444;
+        }
+
+        .content-section ul {
+            margin: 20px 0;
+            padding-left: 30px;
+        }
+
+        .content-section li {
+            margin-bottom: 10px;
+            font-size: 1.05rem;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <div class="logo">Port Orford Ductless Pro</div>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Emergency Banner -->
+    <div class="emergency-banner">
+        🚨 24/7 Emergency HVAC Service Available - Call (888) 918-9104 Now! 🚨
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Port Orford's #1 Ductless Mini Split Experts</h1>
+                <p>Professional installation, repair, and maintenance of ductless mini split systems. Serving Port Orford, OR and surrounding areas with 24/7 emergency service.</p>
+                <a href="tel:(888) 918-9104" class="cta-button">Get Free Estimate Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Area -->
+    <section class="service-area">
+        <div class="container">
+            <h2>Proudly Serving Port Orford, Oregon</h2>
+            <p style="color: #1a0033; font-size: 1.2rem;">Professional ductless mini split services throughout Curry County</p>
+            <div class="zip-codes">
+                <div class="zip-code">97465 - Port Orford</div>
+                <div class="zip-code">97444 - Langlois</div>
+                <div class="zip-code">97415 - Bandon</div>
+                <div class="zip-code">97420 - Brookings</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Expert Ductless Mini Split Services in Port Orford, OR</h2>
+            <div class="content-section">
+                <p>When it comes to ductless mini split systems in Port Orford, Oregon, you need a team that combines extensive experience with cutting-edge technology. Our certified HVAC professionals have been serving the Port Orford community and surrounding Curry County areas for over a decade, specializing exclusively in ductless mini split installation, repair, and maintenance services.</p>
+
+                <h3>Why Choose Ductless Mini Splits for Your Port Orford Home?</h3>
+                <p>Port Orford's unique coastal climate presents specific challenges for traditional HVAC systems. The mild, humid conditions along Oregon's southern coast make ductless mini splits the ideal solution for year-round comfort. These advanced systems offer superior energy efficiency, precise temperature control, and the flexibility to heat and cool individual zones in your home without the need for expensive ductwork.</p>
+
+                <p>Ductless mini split systems are particularly well-suited for Port Orford homes because they handle the coastal humidity effectively while providing both heating and cooling capabilities. Unlike traditional central air systems that can lose up to 30% of their efficiency through leaky ductwork, ductless systems deliver conditioned air directly to each room, maximizing comfort while minimizing energy costs.</p>
+
+                <h3>Our Comprehensive Ductless Mini Split Services</h3>
+                <p>As Port Orford's premier ductless mini split specialists, we offer a complete range of services designed to keep your system operating at peak performance year-round. Our factory-trained technicians are equipped with the latest diagnostic tools and genuine manufacturer parts to ensure every job is completed to the highest standards.</p>
+
+                <p>Our installation process begins with a thorough assessment of your home's unique requirements. We consider factors such as room size, insulation levels, window placement, and your family's comfort preferences to design a custom ductless mini split solution. Every installation includes proper refrigerant line sizing, electrical connections, condensate drainage, and comprehensive system testing to ensure optimal performance from day one.</p>
+
+                <h3>Emergency Repair Services Available 24/7</h3>
+                <p>HVAC emergencies don't wait for convenient times, which is why we offer 24/7 emergency repair services throughout Port Orford and the surrounding areas. Whether your ductless mini split system stops working in the middle of a hot summer day or fails to provide heat during a cold winter night, our emergency technicians are ready to respond quickly and restore your comfort.</p>
+
+                <p>Our emergency service includes rapid diagnosis of system problems, on-the-spot repairs when possible, and honest assessments of when replacement might be more cost-effective than repair. We maintain a large inventory of common parts for all major ductless mini split brands, allowing us to complete most repairs during the initial service call.</p>
+
+                <h3>Preventive Maintenance Programs</h3>
+                <p>Regular maintenance is crucial for keeping your ductless mini split system running efficiently and extending its lifespan. Our comprehensive maintenance programs include thorough cleaning of indoor and outdoor units, filter replacement, refrigerant level checks, electrical connection inspection, and performance testing. We also provide seasonal tune-ups to prepare your system for the changing weather conditions that Port Orford experiences throughout the year.</p>
+
+                <p>Customers enrolled in our maintenance programs receive priority scheduling, discounted repair rates, and extended warranty coverage on parts and labor. Our maintenance agreements are designed to prevent small problems from becoming major repairs while ensuring your system operates at maximum efficiency year-round.</p>
+
+                <h3>Local Expertise You Can Trust</h3>
+                <p>As a locally-owned and operated business, we understand the specific challenges that Port Orford homeowners face with their HVAC systems. From the salt air that can corrode outdoor equipment to the humidity levels that require precise dehumidification, we've seen it all and know how to address these unique coastal conditions.</p>
+
+                <p>Our team stays current with the latest ductless mini split technology and regularly attends manufacturer training programs to ensure we can service all makes and models. We're licensed, bonded, and insured, and all our work comes with comprehensive warranties for your peace of mind.</p>
+
+                <h3>Energy Efficiency and Cost Savings</h3>
+                <p>Ductless mini split systems can reduce your heating and cooling costs by up to 40% compared to traditional HVAC systems. This is particularly important in Port Orford, where energy costs can be higher due to the remote coastal location. By eliminating ductwork losses and providing precise zone control, these systems ensure you're only conditioning the spaces you're actually using.</p>
+
+                <p>Many of our Port Orford customers see immediate savings on their utility bills after installing ductless mini splits. The systems' variable-speed compressors adjust their output to match the exact heating or cooling demand, unlike traditional systems that operate at full capacity regardless of actual needs. This smart technology not only saves money but also provides more consistent comfort throughout your home.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Complete Ductless Mini Split & HVAC Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Ductless Mini Split Installation</h3>
+                    <p>Professional installation of single and multi-zone ductless mini split systems. Custom design and sizing for optimal performance and energy efficiency in your Port Orford home.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Ductless Mini Split Repair</h3>
+                    <p>Expert repair services for all major brands including Mitsubishi, Daikin, Fujitsu, LG, and more. Fast diagnosis and reliable repairs with genuine parts.</p>
+                </div>
+                <div class="service-card">
+                    <h3>System Maintenance & Tune-ups</h3>
+                    <p>Comprehensive maintenance programs to keep your system running efficiently. Regular cleaning, filter changes, and performance optimization.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Heat Pump Services</h3>
+                    <p>Complete heat pump installation, repair, and maintenance. Energy-efficient heating solutions perfect for Port Orford's coastal climate.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Air Conditioning Repair</h3>
+                    <p>Fast, reliable AC repair services for all types of cooling systems. Emergency service available 24/7 for urgent cooling needs.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Heating System Services</h3>
+                    <p>Furnace repair, heat pump maintenance, and heating system installation. Keep your Port Orford home warm and comfortable all winter.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Refrigerant Leak Detection</h3>
+                    <p>Advanced leak detection services using electronic sensors and UV dyes. Quick identification and repair of refrigerant leaks to maintain system efficiency.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Noise Reduction Services</h3>
+                    <p>Specialized services to reduce HVAC system noise. Vibration dampening, sound insulation, and equipment relocation for quieter operation.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Insulation Services</h3>
+                    <p>Professional insulation installation and upgrades. Improve energy efficiency and reduce heating and cooling costs in your Port Orford home.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Thermostat Repair & Installation</h3>
+                    <p>Smart thermostat installation, programming, and repair. Upgrade to programmable or WiFi-enabled thermostats for better comfort control.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Expansion Tank Installation</h3>
+                    <p>Professional expansion tank installation and replacement. Protect your heating system from pressure damage with properly sized expansion tanks.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Duct Cleaning Services</h3>
+                    <p>Thorough duct cleaning to improve indoor air quality and system efficiency. Remove dust, debris, and allergens from your ductwork.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Air Quality Solutions</h3>
+                    <p>Indoor air quality testing and improvement. Air purifiers, humidity control, and ventilation solutions for healthier indoor environments.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Energy Efficiency Audits</h3>
+                    <p>Comprehensive home energy audits to identify improvement opportunities. Professional recommendations to reduce energy costs and improve comfort.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Commercial HVAC Services</h3>
+                    <p>Complete commercial HVAC solutions for Port Orford businesses. Installation, repair, and maintenance of commercial heating and cooling systems.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Emergency HVAC Services</h3>
+                    <p>24/7 emergency repair services for urgent HVAC problems. Rapid response team ready to restore your comfort day or night.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose">
+        <div class="container">
+            <h2 class="section-title">Why Port Orford Chooses Our Ductless Mini Split Experts</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">⚡</div>
+                    <h3>24/7 Emergency Service</h3>
+                    <p>Round-the-clock emergency repairs when you need us most</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🏆</div>
+                    <h3>Certified Technicians</h3>
+                    <p>Factory-trained, licensed, and insured HVAC professionals</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">💯</div>
+                    <h3>100% Satisfaction Guarantee</h3>
+                    <p>We stand behind our work with comprehensive warranties</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Local Port Orford Experts</h3>
+                    <p>Deep understanding of coastal climate challenges</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2 class="section-title">Real Reviews from Satisfied Port Orford Customers</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Outstanding service! They installed our ductless mini split system quickly and professionally. The technicians were knowledgeable and explained everything clearly. Our energy bills have dropped significantly since the installation."</p>
+                    <div class="reviewer">- Sarah Johnson, Port Orford</div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Called them for emergency repair on a Sunday evening and they had someone out within 2 hours. Fixed the problem quickly and the price was very reasonable. Highly recommend for anyone in Port Orford needing HVAC services."</p>
+                    <div class="reviewer">- Mike Thompson, Curry County</div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Been using them for maintenance on our ductless systems for 3 years now. Always professional, always on time, and their preventive care has saved us from major repairs. Best HVAC company on the Oregon coast!"</p>
+                    <div class="reviewer">- Linda Rodriguez, Port Orford</div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Excellent installation of our multi-zone ductless system. They handled all the permits and inspections. The system works perfectly and our home has never been more comfortable. Worth every penny!"</p>
+                    <div class="reviewer">- Robert Chen, Langlois</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Ready to Experience Superior Comfort?</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 30px;">Contact Port Orford's most trusted ductless mini split experts today for your free, no-obligation estimate.</p>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3>📞 Call Us Now</h3>
+                    <p style="font-size: 1.5rem; font-weight: 700;">(888) 918-9104</p>
+                </div>
+                <div class="contact-item">
+                    <h3>📍 Service Area</h3>
+                    <p>Port Orford, OR 97465<br>Curry County & Beyond</p>
+                </div>
+                <div class="contact-item">
+                    <h3>🕒 Availability</h3>
+                    <p>24/7 Emergency Service<br>Regular Hours: Mon-Fri 7AM-7PM</p>
+                </div>
+            </div>
+            
+            <a href="tel:(888) 918-9104" class="cta-button" style="margin-top: 30px;">Schedule Your Free Estimate</a>
+        </div>
+    </section>
+
+    <!-- Floating Phone Button -->
+    <a href="tel:(888) 918-9104" class="floating-phone">📞 (888) 918-9104</a>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 100;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Header background change on scroll
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(26, 0, 51, 0.98)';
+            } else {
+                header.style.background = 'rgba(26, 0, 51, 0.95)';
+            }
+        });
+
+        // Mobile menu toggle (if needed for future enhancement)
+        const mobileMenuToggle = document.createElement('button');
+        mobileMenuToggle.innerHTML = '☰';
+        mobileMenuToggle.style.cssText = `
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        `;
+        
+        // Add mobile menu functionality for smaller screens
+        function checkScreenSize() {
+            const navLinks = document.querySelector('.nav-links');
+            if (window.innerWidth <= 768) {
+                mobileMenuToggle.style.display = 'block';
+                if (!document.querySelector('.mobile-menu-toggle')) {
+                    mobileMenuToggle.classList.add('mobile-menu-toggle');
+                    document.querySelector('nav').appendChild(mobileMenuToggle);
+                }
+            } else {
+                mobileMenuToggle.style.display = 'none';
+                navLinks.style.display = 'flex';
+            }
+        }
+
+        window.addEventListener('resize', checkScreenSize);
+        checkScreenSize();
+
+        // Analytics event tracking for phone clicks
+        document.querySelectorAll('a[href^="tel:"]').forEach(link => {
+            link.addEventListener('click', function() {
+                if (typeof gtag !== 'undefined') {
+                    gtag('event', 'phone_click', {
+                        event_category: 'engagement',
+                        event_label: 'phone_number_click'
+                    });
+                }
+            });
+        });
+
+        // Form submission tracking (for future contact forms)
+        function trackFormSubmission(formType) {
+            if (typeof gtag !== 'undefined') {
+                gtag('event', 'form_submit', {
+                    event_category: 'lead_generation',
+                    event_label: formType
+                });
+            }
+        }
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe service cards for animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const serviceCards = document.querySelectorAll('.service-card, .review-card, .feature-item');
+            serviceCards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
